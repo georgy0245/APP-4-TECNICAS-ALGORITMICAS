@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <ProjectSession>
+    <PathDelim Value="\"/>
+    <Version Value="12"/>
+    <BuildModes Active="Default"/>
+    <Units>
+      <Unit>
+        <Filename Value="T2E03.lpr"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="-1"/>
+        <CursorPos X="29" Y="22"/>
+        <UsageCount Value="41"/>
+      </Unit>
+      <Unit>
+        <Filename Value="uventana.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="Form1"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <TopLine Value="64"/>
+        <CursorPos X="3" Y="163"/>
+        <UsageCount Value="41"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="uvector.pas"/>
+        <IsPartOfProject Value="True"/>
+        <IsVisibleTab Value="True"/>
+        <EditorIndex Value="1"/>
+        <TopLine Value="28"/>
+        <CursorPos X="24" Y="504"/>
+        <UsageCount Value="41"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="..\APPLI\APLI2\uvector.pas"/>
+        <EditorIndex Value="-1"/>
+        <CursorPos X="33" Y="142"/>
+        <UsageCount Value="14"/>
+      </Unit>
+      <Unit>
+        <Filename Value="t2e03.pas"/>
+        <UnitName Value="T2E03"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="7"/>
+        <UsageCount Value="10"/>
+      </Unit>
+      <Unit>
+        <Filename Value="..\..\..\..\..\AppData\Local\Temp\5945dd34-397d-4922-8db4-d99547ea9653_PLaberinto.zip.653\PLaberinto\flaberinto.pas"/>
+        <EditorIndex Value="-1"/>
+        <UsageCount Value="10"/>
+      </Unit>
+      <Unit>
+        <Filename Value="..\..\..\..\..\AppData\Local\Temp\d073299c-90b7-4008-9e09-e8f4c0589359_PLaberinto.zip.359\PLaberinto\flaberinto.pas"/>
+        <EditorIndex Value="-1"/>
+        <UsageCount Value="10"/>
+      </Unit>
+      <Unit>
+        <Filename Value="..\..\..\..\..\AppData\Local\Temp\cf67ae7b-3a16-418a-9974-a6c41e6028a3_PLaberinto.zip.8a3\PLaberinto\PLaberinto.lpr"/>
+        <EditorIndex Value="-1"/>
+        <UsageCount Value="10"/>
+      </Unit>
+      <Unit>
+        <Filename Value="..\..\..\..\..\AppData\Local\Temp\12330bc7-0bdb-4231-84f3-a03ff9043fbf_PLaberinto.zip.fbf\PLaberinto\ujuego.pas"/>
+        <EditorIndex Value="-1"/>
+        <UsageCount Value="10"/>
+      </Unit>
+    </Units>
+    <JumpHistory HistoryIndex="29">
+      <Position>
+        <Filename Value="uvector.pas"/>
+        <Caret Line="81" Column="14" TopLine="72"/>
+      </Position>
+      <Position>
+        <Filename Value="uventana.pas"/>
+        <Caret Line="129" Column="59" TopLine="117"/>
+      </Position>
+      <Position>
+        <Filename Value="uvector.pas"/>
+        <Caret Line="46" Column="29" TopLine="30"/>
+      </Position>
+      <Position>
+        <Filename Value="uventana.pas"/>
+        <Caret Line="143" Column="62" TopLine="135"/>
+      </Position>
+      <Position>
+        <Filename Value="uventana.pas"/>
+        <Caret Line="144" Column="62" TopLine="136"/>
+      </Position>
+      <Position>
+        <Filename Value="uventana.pas"/>
+        <Caret Line="151" Column="62" TopLine="143"/>
+      </Position>
+      <Position>
+        <Filename Value="uventana.pas"/>
+        <Caret Line="136" Column="14" TopLine="133"/>
+      </Position>
+      <Position>
+        <Filename Value="uvector.pas"/>
+        <Caret Line="45" Column="32" TopLine="37"/>
+      </Position>
+      <Position>
+        <Filename Value="uvector.pas"/>
+        <Caret Line="441" Column="15" TopLine="433"/>
+      </Position>
+      <Position>
+        <Filename Value="uventana.pas"/>
+        <Caret Line="141" Column="15" TopLine="133"/>
+      </Position>
+      <Position>
+        <Filename Value="uventana.pas"/>
+        <Caret Line="142" Column="15" TopLine="134"/>
+      </Position>
+      <Position>
+        <Filename Value="uvector.pas"/>
+        <Caret Line="462" Column="32" TopLine="447"/>
+      </Position>
+      <Position>
+        <Filename Value="uvector.pas"/>
+        <Caret Line="451" Column="13" TopLine="441"/>
+      </Position>
+      <Position>
+        <Filename Value="uvector.pas"/>
+        <Caret Line="496" Column="42" TopLine="485"/>
+      </Position>
+      <Position>
+        <Filename Value="uventana.pas"/>
+        <Caret Line="12" Column="26" TopLine="12"/>
+      </Position>
+      <Position>
+        <Filename Value="uventana.pas"/>
+        <Caret Line="151" Column="3" TopLine="140"/>
+      </Position>
+      <Position>
+        <Filename Value="uventana.pas"/>
+        <Caret Line="133" Column="40" TopLine="123"/>
+      </Position>
+      <Position>
+        <Filename Value="uventana.pas"/>
+        <Caret Line="151" Column="38" TopLine="144"/>
+      </Position>
+      <Position>
+        <Filename Value="uvector.pas"/>
+        <Caret Line="482" Column="19" TopLine="472"/>
+      </Position>
+      <Position>
+        <Filename Value="uventana.pas"/>
+        <Caret Line="151" Column="41" TopLine="141"/>
+      </Position>
+      <Position>
+        <Filename Value="uventana.pas"/>
+        <Caret Line="142" Column="55" TopLine="138"/>
+      </Position>
+      <Position>
+        <Filename Value="uventana.pas"/>
+        <Caret Line="157" Column="16" TopLine="155"/>
+      </Position>
+      <Position>
+        <Filename Value="uvector.pas"/>
+        <Caret Line="463" Column="14" TopLine="448"/>
+      </Position>
+      <Position>
+        <Filename Value="uventana.pas"/>
+        <Caret Line="157" Column="16" TopLine="155"/>
+      </Position>
+      <Position>
+        <Filename Value="uventana.pas"/>
+        <Caret Line="127" Column="40" TopLine="126"/>
+      </Position>
+      <Position>
+        <Filename Value="uventana.pas"/>
+        <Caret Line="152" Column="59" TopLine="150"/>
+      </Position>
+      <Position>
+        <Filename Value="uventana.pas"/>
+        <Caret Line="158" Column="31" TopLine="151"/>
+      </Position>
+      <Position>
+        <Filename Value="uvector.pas"/>
+        <Caret Line="505" Column="11" TopLine="488"/>
+      </Position>
+      <Position>
+        <Filename Value="uvector.pas"/>
+        <Caret Line="504" Column="31" TopLine="490"/>
+      </Position>
+      <Position>
+        <Filename Value="uventana.pas"/>
+        <Caret Line="166" Column="14" TopLine="151"/>
+      </Position>
+    </JumpHistory>
+    <RunParams>
+      <FormatVersion Value="2"/>
+      <Modes ActiveMode=""/>
+    </RunParams>
+  </ProjectSession>
+</CONFIG>
